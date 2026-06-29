@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Github Repo Finder</title>
+  </head>
+  <body>
+    <div
+      class="card"
+      style="
+        width: 18rem;
+        border: 2px solid black;
+        border-radius: 5px;
+        padding: 10px;
+        margin: 10px;
+      "
+    >
+      <h1>Github Repo Finder</h1>
+      <div class="form-group">
+        <select class="form-select" id="language">
+          <option value="">Select a language</option>
+          <option value="javascript">JavaScript</option>
+          <option value="python">Python</option>
+          <option value="java">Java</option>
+          <option value="c++">C++</option>
+          <option value="ruby">Ruby</option>
+        </select>
+      </div>
+
+      <div class="card-body">
+        <h3 id="card-title">--</h3>
+        <p id="card-text">
+          --
+        </p>
+        <div class="stats" style="display: flex; justify-content: space-between;margin-bottom: 20px; margin-top: 20px;">
+          ⭐: <span id="card-stars">--</span>
+          🍴:<span id="card-forks">--</span>
+          🚨:<span id="card-issues">--</span>
+        </div>
+        <a href="" class="card-link"><button class="btn">Explore</button></a>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
